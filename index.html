@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beyond Prompting – Inscription</title>
-<meta name="description" content="Atelier pratique gratuit de 2h30 sur le Context Engineering et la fiabilité de l'IA générative, appliqué à la finance. Club DataIn, campus Dauphine Tunis, mercredi 16 décembre à 14h00.">
+<meta name="description" content="Atelier pratique de 2h30 sur le Context Engineering et la fiabilité de l'IA générative, appliqué à la finance. Club DataIn, campus Dauphine Tunis, mercredi 16 décembre 2026 à 14h00.">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -26,9 +26,9 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;text-wrap:balance}
 .hero h1{font-size:clamp(64px,13vw,150px);line-height:.92;letter-spacing:-.035em;margin-top:22px}
 .hero h1 span{color:var(--vio)}
 .tag{font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,3.2vw,32px);color:var(--mint);margin:20px 0 0;font-weight:500}
-.lead{max-width:620px;color:var(--mute);font-size:clamp(17px,1.8vw,19px);margin:18px 0 0}
+.lead{max-width:640px;color:var(--mute);font-size:clamp(17px,1.8vw,19px);margin:18px 0 0}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0;padding:0;list-style:none}
-.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;white-space:nowrap}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px}
 .facts b{color:var(--mint);font-weight:600}
 .cta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
 .cta small{color:var(--mute);font-size:15px}
@@ -47,6 +47,11 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;text-wrap:balance}
 .speaker .role{color:var(--vio);margin:4px 0 12px;font-size:18px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .chips li{border:1px solid rgba(94,234,212,.45);color:var(--mint);border-radius:999px;padding:5px 14px;font-size:14px}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.info b{display:block;font-family:'Space Grotesk',sans-serif;font-size:20px;color:var(--mint);margin-bottom:6px}
+.info p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:760px){.info{grid-template-columns:minmax(0,1fr)}}
 .final{background:linear-gradient(180deg,transparent,rgba(124,58,237,.16));border-top:1px solid var(--line)}
 .final .box{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
 .when{font-family:'Space Grotesk',sans-serif}
@@ -63,19 +68,19 @@ footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid
       <span class="datain"><img src="https://tunis.dauphine.psl.eu/fileadmin_tunis/Dauphine_Tunis/Vie_campus/Associations/dataln.png" alt="Club DataIn"></span>
       <img class="dau" src="https://tunis.dauphine.psl.eu/_assets/4ad852879daddd0ddb4f19951dc58cb9/Images/logos/Tunis-Blanc.svg" alt="Dauphine Tunis – Paris Sciences &amp; Lettres">
     </div>
-    <span class="pill">Atelier pratique · 2h30 · Gratuit</span>
+    <span class="pill">Atelier pratique · 2h30 · Membres DataIn prioritaires</span>
     <h1>Beyond<br><span>Prompting</span></h1>
     <p class="tag">Better context, better AI? Let's measure it!</p>
-    <p class="lead">Comment le choix et la structuration du contexte rendent l'IA générative plus fiable, mesuré sur des cas pratiques en finance.</p>
+    <p class="lead">À partir de cas pratiques en finance, vous expérimenterez en équipe pour comprendre comment la sélection et la structuration du contexte influencent la qualité des réponses de l'IA générative.</p>
     <ul class="facts">
       <li><b>Mer. 16 décembre</b></li>
       <li><b>14h00</b> · 2h30</li>
       <li>Campus Dauphine Tunis</li>
-      <li>Places limitées</li>
+      <li>Gratuit pour les membres DataIn · 5 DT sinon</li>
     </ul>
     <div class="cta">
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScWR1NcHToMRf_k5ad_9uyOpndrU6PlsqiqOTckC7kXLmZ2tw/viewform" target="_blank" rel="noopener">S'inscrire gratuitement</a>
-      <small>Inscription en moins d'une minute</small>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdSZNTc8fOaTpMRAMMVYIxYgkyeqaxOuZ8-d0mCmgkepalamQ/viewform" target="_blank" rel="noopener">S'inscrire</a>
+      <small>Places limitées · participants sélectionnés</small>
     </div>
   </div>
 </header>
@@ -104,14 +109,24 @@ footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid
     </div>
   </div>
 </section>
+<section class="band" style="padding-top:0" aria-labelledby="t-info">
+  <div class="wrap">
+    <h2 id="t-info">Infos pratiques</h2>
+    <div class="info">
+      <div><b>Participation</b><p>Gratuite pour les membres du club DataIn, 5 DT pour les autres participants sélectionnés.</p></div>
+      <div><b>Sélection</b><p>Places limitées : les membres DataIn sont prioritaires. La confirmation vous sera envoyée par e-mail.</p></div>
+      <div><b>À prévoir</b><p>Apportez votre ordinateur portable et soyez disponible pour les 2h30 de l'atelier.</p></div>
+    </div>
+  </div>
+</section>
 <section class="band final" id="inscription" aria-labelledby="t-ins">
   <div class="wrap box">
     <div class="when">
       <h2 id="t-ins" class="d">Mer. 16 déc.</h2>
       <div class="h">14h00 · Campus Dauphine Tunis</div>
-      <div class="p">Atelier gratuit · 2h30 · Places limitées</div>
+      <div class="p">Gratuit pour les membres DataIn · 5 DT sinon · Places limitées</div>
     </div>
-    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScWR1NcHToMRf_k5ad_9uyOpndrU6PlsqiqOTckC7kXLmZ2tw/viewform" target="_blank" rel="noopener">S'inscrire gratuitement</a>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdSZNTc8fOaTpMRAMMVYIxYgkyeqaxOuZ8-d0mCmgkepalamQ/viewform" target="_blank" rel="noopener">S'inscrire</a>
   </div>
 </section>
 <footer><div class="wrap">Organisé par le club DataIn · Université Paris Dauphine-PSL, campus de Tunis</div></footer>
