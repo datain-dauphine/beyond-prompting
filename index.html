@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond Prompting – Inscription</title>
+<meta name="description" content="Atelier pratique gratuit de 2h30 sur le Context Engineering et la fiabilité de l'IA générative, appliqué à la finance. Club DataIn, campus Dauphine Tunis, mercredi 16 décembre à 14h00.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0F1229;--ink:#F5F7FF;--mute:#AEB4CF;--vio:#C4B5FD;--mint:#5EEAD4;--card:rgba(245,247,255,.06);--line:rgba(245,247,255,.14)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;text-wrap:balance}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:999px;background:var(--mint);color:#0F1229;font-weight:600;font-size:18px;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{background:#99F6E4;transform:translateY(-1px)}.btn:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hero{background:radial-gradient(circle at 85% 30%,rgba(124,58,237,.35),transparent 45%),radial-gradient(circle at 95% 55%,rgba(94,234,212,.14),transparent 35%),radial-gradient(rgba(196,181,253,.22) 1.2px,transparent 1.6px) 0 0/26px 26px,var(--bg);padding:28px 0 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.top .datain{background:#fff;border-radius:12px;padding:6px 12px;display:flex}
+.top .datain img{height:46px;width:auto;display:block}
+.top .dau{height:42px;width:auto;display:block}
+.pill{display:inline-block;margin-top:clamp(48px,9vw,110px);font-size:14px;font-weight:600;color:#0F1229;background:var(--mint);padding:7px 16px;border-radius:999px}
+.hero h1{font-size:clamp(64px,13vw,150px);line-height:.92;letter-spacing:-.035em;margin-top:22px}
+.hero h1 span{color:var(--vio)}
+.tag{font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,3.2vw,32px);color:var(--mint);margin:20px 0 0;font-weight:500}
+.lead{max-width:620px;color:var(--mute);font-size:clamp(17px,1.8vw,19px);margin:18px 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0;padding:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;white-space:nowrap}
+.facts b{color:var(--mint);font-weight:600}
+.cta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.cta small{color:var(--mute);font-size:15px}
+.band{padding:clamp(48px,7vw,88px) 0}
+.band h2{font-size:clamp(30px,4vw,44px);line-height:1.08}
+.band .sub{color:var(--mute);margin:10px 0 0;max-width:640px}
+.prog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+.prog article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.prog h3{font-size:21px;color:var(--vio);margin-bottom:8px}
+.prog p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:640px){.prog{grid-template-columns:minmax(0,1fr)}}
+.speaker{display:flex;align-items:center;gap:clamp(18px,3vw,32px);background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,32px);margin-top:28px;flex-wrap:wrap}
+.speaker img{width:clamp(110px,16vw,150px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--vio);flex:none}
+.speaker .who{flex:1 1 260px}
+.speaker h3{font-size:clamp(26px,3vw,32px)}
+.speaker .role{color:var(--vio);margin:4px 0 12px;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid rgba(94,234,212,.45);color:var(--mint);border-radius:999px;padding:5px 14px;font-size:14px}
+.final{background:linear-gradient(180deg,transparent,rgba(124,58,237,.16));border-top:1px solid var(--line)}
+.final .box{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
+.when{font-family:'Space Grotesk',sans-serif}
+.when .d{font-size:clamp(44px,7vw,72px);font-weight:700;line-height:1;letter-spacing:-.02em}
+.when .h{font-size:clamp(20px,2.6vw,26px);color:var(--mint);font-weight:700;margin-top:8px}
+.when .p{font-family:Inter,sans-serif;color:var(--mute);margin-top:4px}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <span class="datain"><img src="https://tunis.dauphine.psl.eu/fileadmin_tunis/Dauphine_Tunis/Vie_campus/Associations/dataln.png" alt="Club DataIn"></span>
+      <img class="dau" src="https://tunis.dauphine.psl.eu/_assets/4ad852879daddd0ddb4f19951dc58cb9/Images/logos/Tunis-Blanc.svg" alt="Dauphine Tunis – Paris Sciences &amp; Lettres">
+    </div>
+    <span class="pill">Atelier pratique · 2h30 · Gratuit</span>
+    <h1>Beyond<br><span>Prompting</span></h1>
+    <p class="tag">Better context, better AI? Let's measure it!</p>
+    <p class="lead">Comment le choix et la structuration du contexte rendent l'IA générative plus fiable, mesuré sur des cas pratiques en finance.</p>
+    <ul class="facts">
+      <li><b>Mer. 16 décembre</b></li>
+      <li><b>14h00</b> · 2h30</li>
+      <li>Campus Dauphine Tunis</li>
+      <li>Places limitées</li>
+    </ul>
+    <div class="cta">
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScWR1NcHToMRf_k5ad_9uyOpndrU6PlsqiqOTckC7kXLmZ2tw/viewform" target="_blank" rel="noopener">S'inscrire gratuitement</a>
+      <small>Inscription en moins d'une minute</small>
+    </div>
+  </div>
+</header>
+<section class="band" aria-labelledby="t-prog">
+  <div class="wrap">
+    <h2 id="t-prog">Au programme</h2>
+    <p class="sub">Pas de théorie hors-sol : on teste, on mesure, on compare.</p>
+    <div class="prog">
+      <article><h3>Du prompt au contexte</h3><p>Comprendre les limites du Prompt Engineering et découvrir le Context Engineering.</p></article>
+      <article><h3>Tester sur des cas financiers</h3><p>Expérimenter différents niveaux de contexte, mesurer la précision des réponses et repérer les hallucinations.</p></article>
+      <article><h3>Trop de contexte ?</h3><p>Explorer l'effet d'un contexte excessif ou hors sujet sur la qualité des réponses.</p></article>
+      <article><h3>Construire une AI Skill</h3><p>Formaliser une expertise métier pour fiabiliser les analyses, puis voir en démo comment les agents IA exploitent contexte, Skills et outils externes.</p></article>
+    </div>
+  </div>
+</section>
+<section class="band" style="padding-top:0" aria-labelledby="t-who">
+  <div class="wrap">
+    <h2 id="t-who">Le formateur</h2>
+    <div class="speaker">
+      <img src="formateur.png" alt="Portrait d'Alaeddine Moussa">
+      <div class="who">
+        <h3>Alaeddine Moussa</h3>
+        <p class="role">Enseignant-chercheur · Software Engineer</p>
+        <ul class="chips"><li>Intelligence artificielle</li><li>NLP</li><li>Machine Learning</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="band final" id="inscription" aria-labelledby="t-ins">
+  <div class="wrap box">
+    <div class="when">
+      <h2 id="t-ins" class="d">Mer. 16 déc.</h2>
+      <div class="h">14h00 · Campus Dauphine Tunis</div>
+      <div class="p">Atelier gratuit · 2h30 · Places limitées</div>
+    </div>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScWR1NcHToMRf_k5ad_9uyOpndrU6PlsqiqOTckC7kXLmZ2tw/viewform" target="_blank" rel="noopener">S'inscrire gratuitement</a>
+  </div>
+</section>
+<footer><div class="wrap">Organisé par le club DataIn · Université Paris Dauphine-PSL, campus de Tunis</div></footer>
+</body>
+</html>
