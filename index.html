@@ -4,101 +4,102 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beyond Prompting – Inscription</title>
-<meta name="description" content="Atelier pratique de 2h30 sur le Context Engineering et la fiabilité de l'IA générative, appliqué à la finance. Club DataIn, campus Dauphine Tunis, mercredi 16 décembre 2026 à 14h00.">
+<meta name="description" content="Formation de 2h30 sur le Context Engineering et la fiabilité de l'IA générative, organisée par le club DataIn à Paris Dauphine Tunis, mercredi 16 décembre 2026 à 14h.">
+<meta property="og:title" content="Beyond Prompting – Better Context, Better AI?">
+<meta property="og:description" content="Formation · 2h30 · Mercredi 16 déc. à 14h · Paris Dauphine Tunis">
+<meta property="og:image" content="https://datain-dauphine.github.io/beyond-prompting/hero.jpg">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0F1229;--ink:#F5F7FF;--mute:#AEB4CF;--vio:#C4B5FD;--mint:#5EEAD4;--card:rgba(245,247,255,.06);--line:rgba(245,247,255,.14)}
+:root{--orange:#F26B1D;--orange2:#FF8A3D;--navy:#111A3A;--ink:#1B1F2E;--mute:#5B6072;--cream:#FFF6EE;--line:#F1DCCB}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;text-wrap:balance}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}
 .wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,18px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:999px;background:var(--mint);color:#0F1229;font-weight:600;font-size:18px;text-decoration:none;transition:transform .15s,background .15s}
-.btn:hover{background:#99F6E4;transform:translateY(-1px)}.btn:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 38px;border-radius:999px;background:var(--orange);color:#fff;font-weight:700;font-size:19px;text-decoration:none;box-shadow:0 10px 30px rgba(242,107,29,.35);transition:transform .15s,background .15s}
+.btn:hover{background:var(--orange2);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-.hero{background:radial-gradient(circle at 85% 30%,rgba(124,58,237,.35),transparent 45%),radial-gradient(circle at 95% 55%,rgba(94,234,212,.14),transparent 35%),radial-gradient(rgba(196,181,253,.22) 1.2px,transparent 1.6px) 0 0/26px 26px,var(--bg);padding:28px 0 72px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.top .datain{background:#fff;border-radius:12px;padding:6px 12px;display:flex}
-.top .datain img{height:46px;width:auto;display:block}
-.top .dau{height:42px;width:auto;display:block}
-.pill{display:inline-block;margin-top:clamp(48px,9vw,110px);font-size:14px;font-weight:600;color:#0F1229;background:var(--mint);padding:7px 16px;border-radius:999px}
-.hero h1{font-size:clamp(64px,13vw,150px);line-height:.92;letter-spacing:-.035em;margin-top:22px}
-.hero h1 span{color:var(--vio)}
-.tag{font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,3.2vw,32px);color:var(--mint);margin:20px 0 0;font-weight:500}
-.lead{max-width:640px;color:var(--mute);font-size:clamp(17px,1.8vw,19px);margin:18px 0 0}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0;padding:0;list-style:none}
-.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px}
-.facts b{color:var(--mint);font-weight:600}
-.cta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
-.cta small{color:var(--mute);font-size:15px}
-.band{padding:clamp(48px,7vw,88px) 0}
-.band h2{font-size:clamp(30px,4vw,44px);line-height:1.08}
-.band .sub{color:var(--mute);margin:10px 0 0;max-width:640px}
-.prog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
-.prog article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.prog h3{font-size:21px;color:var(--vio);margin-bottom:8px}
-.prog p{margin:0;color:var(--mute);font-size:16px}
-@media(max-width:640px){.prog{grid-template-columns:minmax(0,1fr)}}
-.speaker{display:flex;align-items:center;gap:clamp(18px,3vw,32px);background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,32px);margin-top:28px;flex-wrap:wrap}
-.speaker img{width:clamp(110px,16vw,150px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--vio);flex:none}
-.speaker .who{flex:1 1 260px}
-.speaker h3{font-size:clamp(26px,3vw,32px)}
-.speaker .role{color:var(--vio);margin:4px 0 12px;font-size:18px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.chips li{border:1px solid rgba(94,234,212,.45);color:var(--mint);border-radius:999px;padding:5px 14px;font-size:14px}
-.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
-.info div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.info b{display:block;font-family:'Space Grotesk',sans-serif;font-size:20px;color:var(--mint);margin-bottom:6px}
-.info p{margin:0;color:var(--mute);font-size:16px}
-@media(max-width:760px){.info{grid-template-columns:minmax(0,1fr)}}
-.final{background:linear-gradient(180deg,transparent,rgba(124,58,237,.16));border-top:1px solid var(--line)}
-.final .box{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
-.when{font-family:'Space Grotesk',sans-serif}
-.when .d{font-size:clamp(44px,7vw,72px);font-weight:700;line-height:1;letter-spacing:-.02em}
-.when .h{font-size:clamp(20px,2.6vw,26px);color:var(--mint);font-weight:700;margin-top:8px}
-.when .p{font-family:Inter,sans-serif;color:var(--mute);margin-top:4px}
-footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+
+/* Hero : visuel de l'affiche + titre */
+.hero{background:var(--navy);color:#fff;text-align:center}
+.hero .pic{position:relative;max-width:1400px;margin:0 auto}
+.hero .pic img{display:block;width:100%;height:auto}
+.hero .pic::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,var(--navy))}
+.hero .txt{position:relative;margin-top:clamp(-120px,-9vw,-40px);padding:0 18px clamp(48px,7vw,80px)}
+.hero h1{font-weight:900;letter-spacing:-.02em}
+.hero h1 .a{display:block;font-size:clamp(52px,10vw,110px);text-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hero h1 .b{display:block;font-size:clamp(54px,11.5vw,132px);color:var(--orange);text-transform:uppercase;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hero .q{font-weight:800;font-size:clamp(24px,4vw,44px);margin:6px 0 0}
+.tag{display:inline-block;background:#fff;color:var(--navy);font-weight:900;font-size:clamp(22px,3.4vw,36px);padding:6px 26px;margin:26px 0 0;transform:rotate(-2deg);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;list-style:none;padding:0;margin:30px 0 0;font-size:clamp(16px,2vw,20px);font-weight:500}
+.meta li{display:flex;align-items:center;gap:10px}
+.meta svg{width:24px;height:24px;flex:none;color:var(--orange)}
+.cta{margin-top:34px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.price{font-size:15px;color:#C9CEE0}
+.price b{color:#fff}
 </style>
 </head>
 <body>
+
 <header class="hero">
-  <div class="wrap">
-    <div class="top">
-      <span class="datain"><img src="https://tunis.dauphine.psl.eu/fileadmin_tunis/Dauphine_Tunis/Vie_campus/Associations/dataln.png" alt="Club DataIn"></span>
-      <img class="dau" src="https://tunis.dauphine.psl.eu/_assets/4ad852879daddd0ddb4f19951dc58cb9/Images/logos/Tunis-Blanc.svg" alt="Dauphine Tunis – Paris Sciences &amp; Lettres">
-    </div>
-    <span class="pill">Atelier pratique · 2h30 · Membres DataIn prioritaires</span>
-    <h1>Beyond<br><span>Prompting</span></h1>
-    <p class="tag">Better context, better AI? Let's measure it!</p>
-    <p class="lead">À partir de cas pratiques en finance, vous expérimenterez en équipe pour comprendre comment la sélection et la structuration du contexte influencent la qualité des réponses de l'IA générative.</p>
-    <ul class="facts">
-      <li><b>Mer. 16 décembre</b></li>
-      <li><b>14h00</b> · 2h30</li>
-      <li>Campus Dauphine Tunis</li>
-      <li>Membres DataIn : <b>gratuit</b> · Non-membres : <b>5 DT</b></li>
+  <div class="pic"><img src="hero.jpg" width="1122" height="552" alt="Club DataIn et Dauphine Tunis : une sculpture orange géante en forme de personnage pixelisé devant le campus"></div>
+  <div class="txt">
+    <h1><span class="a">Beyond</span><span class="b">Prompting</span></h1>
+    <p class="q">Better Context, Better AI?</p>
+    <div class="tag">Formation · 2h30</div>
+    <ul class="meta">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Mercredi 16 déc. à 14h</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Paris Dauphine Tunis</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Formateur : Alaeddine Moussa</li>
     </ul>
     <div class="cta">
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdSZNTc8fOaTpMRAMMVYIxYgkyeqaxOuZ8-d0mCmgkepalamQ/viewform" target="_blank" rel="noopener">S'inscrire</a>
-      <small>Places limitées · participants sélectionnés</small>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdSZNTc8fOaTpMRAMMVYIxYgkyeqaxOuZ8-d0mCmgkepalamQ/viewform" target="_blank" rel="noopener">Inscrivez-vous</a>
+      <span class="price">Membres DataIn : <b>gratuit</b> · Non-membres : <b>5&nbsp;DT</b> · Places limitées</span>
     </div>
   </div>
 </header>
+
+<style>
+.band{padding:clamp(56px,8vw,96px) 0}
+.kicker{font-weight:700;color:var(--orange);font-size:15px;margin:0 0 8px}
+.band h2{font-size:clamp(32px,4.4vw,48px);font-weight:900;color:var(--navy)}
+.band .sub{color:var(--mute);margin:12px 0 0;max-width:640px}
+.prog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
+.prog article{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 6px 18px rgba(17,26,58,.05)}
+.prog .n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--orange);color:#fff;font-weight:800;margin-bottom:14px}
+.prog h3{font-size:21px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.prog p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:680px){.prog{grid-template-columns:minmax(0,1fr)}}
+</style>
 <section class="band" aria-labelledby="t-prog">
   <div class="wrap">
-    <h2 id="t-prog">Au programme</h2>
-    <p class="sub">Pas de théorie hors-sol : on teste, on mesure, on compare.</p>
+    <p class="kicker">Formation Prompt Engineering</p>
+    <h2 id="t-prog">Apprenez à concevoir des prompts efficaces pour tirer le meilleur de l'IA générative</h2>
+    <p class="sub">À partir de cas pratiques en finance, vous expérimenterez en équipe pour comprendre comment la sélection et la structuration du contexte influencent la qualité des réponses de l'IA.</p>
     <div class="prog">
-      <article><h3>Du prompt au contexte</h3><p>Comprendre les limites du Prompt Engineering et découvrir le Context Engineering.</p></article>
-      <article><h3>Tester sur des cas financiers</h3><p>Expérimenter différents niveaux de contexte, mesurer la précision des réponses et repérer les hallucinations.</p></article>
-      <article><h3>Trop de contexte ?</h3><p>Explorer l'effet d'un contexte excessif ou hors sujet sur la qualité des réponses.</p></article>
-      <article><h3>Construire une AI Skill</h3><p>Formaliser une expertise métier pour fiabiliser les analyses, puis voir en démo comment les agents IA exploitent contexte, Skills et outils externes.</p></article>
+      <article><span class="n">1</span><h3>Du prompt au contexte</h3><p>Comprendre les limites du Prompt Engineering et découvrir le Context Engineering.</p></article>
+      <article><span class="n">2</span><h3>Tester sur des cas financiers</h3><p>Expérimenter différents niveaux de contexte, mesurer la précision des réponses et repérer les hallucinations.</p></article>
+      <article><span class="n">3</span><h3>Trop de contexte ?</h3><p>Explorer l'effet d'un contexte excessif ou hors sujet sur la qualité des réponses.</p></article>
+      <article><span class="n">4</span><h3>Construire une AI Skill</h3><p>Formaliser une expertise métier pour fiabiliser les analyses, puis voir en démo comment les agents IA exploitent contexte, Skills et outils externes.</p></article>
     </div>
   </div>
 </section>
+
+<style>
+.speaker{display:flex;align-items:center;gap:clamp(20px,3vw,36px);background:var(--navy);color:#fff;border-radius:28px;padding:clamp(22px,3.5vw,40px);margin-top:30px;flex-wrap:wrap}
+.speaker img{width:clamp(120px,17vw,170px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid var(--orange);flex:none}
+.speaker .who{flex:1 1 260px}
+.speaker h3{font-size:clamp(28px,3.4vw,36px);font-weight:900}
+.speaker .role{color:#C9CEE0;margin:6px 0 14px;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{background:var(--orange);color:#fff;border-radius:999px;padding:5px 15px;font-size:14px;font-weight:600}
+</style>
 <section class="band" style="padding-top:0" aria-labelledby="t-who">
   <div class="wrap">
-    <h2 id="t-who">Le formateur</h2>
+    <p class="kicker">Le formateur</p>
+    <h2 id="t-who">Qui anime la formation ?</h2>
     <div class="speaker">
       <img src="formateur.png" alt="Portrait d'Alaeddine Moussa">
       <div class="who">
@@ -109,26 +110,40 @@ footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid
     </div>
   </div>
 </section>
+
+<style>
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.info div{background:#fff;border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:18px;padding:24px}
+.info b{display:block;font-size:20px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.info p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:800px){.info{grid-template-columns:minmax(0,1fr)}}
+.final{background:var(--orange);color:#fff;text-align:center}
+.final h2{color:#fff;font-size:clamp(40px,7vw,76px)}
+.final p{margin:12px 0 28px;font-size:clamp(18px,2.4vw,24px);font-weight:600}
+.final .btn{background:var(--navy);box-shadow:0 10px 30px rgba(17,26,58,.35)}
+.final .btn:hover{background:#1E2A5A}
+footer{background:var(--navy);color:#C9CEE0;padding:26px 0 34px;font-size:14px;text-align:center}
+</style>
 <section class="band" style="padding-top:0" aria-labelledby="t-info">
   <div class="wrap">
-    <h2 id="t-info">Infos pratiques</h2>
+    <p class="kicker">Infos pratiques</p>
+    <h2 id="t-info">Avant de vous inscrire</h2>
     <div class="info">
       <div><b>Participation</b><p>Gratuite pour les membres du club DataIn, 5 DT pour les autres participants sélectionnés.</p></div>
       <div><b>Sélection</b><p>Places limitées : les membres DataIn sont prioritaires. La confirmation vous sera envoyée par e-mail.</p></div>
-      <div><b>À prévoir</b><p>Apportez votre ordinateur portable et soyez disponible pour les 2h30 de l'atelier.</p></div>
+      <div><b>À prévoir</b><p>Apportez votre ordinateur portable et soyez disponible pour les 2h30 de la formation.</p></div>
     </div>
   </div>
 </section>
-<section class="band final" id="inscription" aria-labelledby="t-ins">
-  <div class="wrap box">
-    <div class="when">
-      <h2 id="t-ins" class="d">Mer. 16 déc.</h2>
-      <div class="h">14h00 · Campus Dauphine Tunis</div>
-      <div class="p">Membres DataIn : gratuit · Non-membres : 5 DT · Places limitées</div>
-    </div>
-    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdSZNTc8fOaTpMRAMMVYIxYgkyeqaxOuZ8-d0mCmgkepalamQ/viewform" target="_blank" rel="noopener">S'inscrire</a>
+
+<section class="band final" aria-labelledby="t-ins">
+  <div class="wrap">
+    <h2 id="t-ins">Mercredi 16 déc. · 14h</h2>
+    <p>Paris Dauphine Tunis · Formation de 2h30</p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdSZNTc8fOaTpMRAMMVYIxYgkyeqaxOuZ8-d0mCmgkepalamQ/viewform" target="_blank" rel="noopener">Inscrivez-vous</a>
   </div>
 </section>
+
 <footer><div class="wrap">Organisé par le club DataIn · Université Paris Dauphine-PSL, campus de Tunis</div></footer>
 </body>
 </html>
